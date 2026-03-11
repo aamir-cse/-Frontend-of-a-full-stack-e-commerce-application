@@ -19,12 +19,17 @@ const CustomerRouters = () => {
       <Routes>
         <Route path="/" element={<Homepage />}></Route>
         <Route path="/cart" element={<Cart />}></Route>
-        <Route path="/:lavelOne/:lavelTwo/:lavelThree" element={<Product />}></Route>
-       <Route path="/product/:productId" element={<ProductDetails />}></Route>
-       <Route path="/checkout" element={<Checkout />}></Route>
-       <Route path="/account/order" element={<Order />}></Route>
-       <Route path="/account/order/:orderId" element={<OrderDetails />}></Route>
-       
+        <Route
+          path="/:lavelOne/:lavelTwo/:lavelThree"
+          element={<Product />}
+        ></Route>
+        <Route path="/product/:productId" element={<ProductDetails />}></Route>
+        <Route path="/checkout" element={<Checkout />}></Route>
+        <Route path="/account/order" element={<Order />}></Route>
+        <Route
+          path="/account/order/:orderId"
+          element={<OrderDetails />}
+        ></Route>
       </Routes>
       <div>
         <Footer />

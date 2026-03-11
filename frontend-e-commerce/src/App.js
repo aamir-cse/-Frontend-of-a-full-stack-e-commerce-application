@@ -10,7 +10,7 @@ import Checkout from "./customer/components/Checkout/Checkout";
 import Order from "./customer/components/Order/Order";
 import OrderDetails from "./customer/components/Order/OrderDetails";
 import CustomerRouters from "./Routers/CustomerRouters";
-import { Routes , Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 
 function App() {
   return (
@@ -18,8 +18,6 @@ function App() {
       <Routes>
         <Route path="/*" element={<CustomerRouters />}></Route>
       </Routes>
-
-     
     </div>
   );
 }
